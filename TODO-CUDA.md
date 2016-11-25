@@ -1,7 +1,7 @@
 * intro/Installation.html : more details on CUDA installation
 * add a FAQ + developer manual
-* CHANGELOG for 4.6
-* test global function. Add unittest
+* CHANGELOG for 4.6 (started)
+* test global function on CUDA devices.
 * spiking neurons with mean firing rate on CUDA
 * Test global operations (min/max) on synapses CUDA
 * continous integration of inputs for spikes
