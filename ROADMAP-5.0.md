@@ -16,3 +16,7 @@ net.parallel_run(10, simulate)
 ## Saving / loading of networks
 
 Saving using the numpy methods has created a lot of bugs (ragged lists). We should find a more appropriate format.
+
+## Report: Add a scheme of the network
+
+One could try to add a sketch of the network to the report. This could help to understand the structure of the model better.
